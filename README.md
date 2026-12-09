@@ -17,3 +17,10 @@ int _printf(const char *format, ...);
 ## Compilation
 
 gcc -Wall -Werror -Wextra -pedantic -std=gnu89 -Wno-format *.c
+
+## Task 1
+
+Additional conversion specifiers:
+
+- %d: Print a signed decimal integer
+- %i: Print a signed integer
